@@ -26,7 +26,7 @@ small{color:var(--mut)}ul{padding-left:18px}.scroll{overflow-x:auto}table{border
 <li><b>Golpes:</b> há ataques corpo a corpo e elementais. Só os elementais causam dano extra por fraqueza.</li>
 <li><b>Crítico:</b> 8% de chance, com 1,5x de dano.</li>
 <li><b>Captura:</b> só em selvagens, com qualquer vida. Quanto menos vida, maior a chance. Numa NergiBox comum: 15% + até 65% conforme o dano (máximo 95%).</li>
-<li><b>Evolução:</b> aperte “Evoluir!” durante a batalha. 2º estágio no LVL 21, 3º no LVL 31, Ultra no LVL 51. O LVL máximo é 100.</li>
+<li><b>Evolução:</b> aperte “Evoluir!” durante a batalha. 2º estágio no LVL 20, 3º no LVL 40, Ultra no LVL 60. O LVL máximo é 100.</li>
 <li><b>Experiência:</b> a cada inimigo derrotado, quem causou mais dano (e está vivo) ganha 5, 3 ou 1 LVL (1º, 2º, 3º estágio ou Ultra). Os outros que acertaram ganham 1.</li>
 <li><b>Cura:</b> Jason (na casa dele), Posto Nergi (Rota 2) e Santuário Nergi (Rota 3).</li>
 <li><b>Menu:</b> tecla M, com Mapa, Inventário, NergiMons e Enciclopédia.</li>
@@ -88,12 +88,12 @@ for(const [a,b,mons,noUltra] of L){
  for(const [nome,st,atks] of mons){
   const id=String(++n).padStart(3,'0'),slug=nome.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-');
   let hp=[50,100,150,250][st-1];if(b==='Lendário'||b==='Anti-Materia')hp+=st==2?20:st>2?30:0;
-  let extra=st<4?`, ${hp+10} no LVL ${[10,25,40][st-1]}`:'';
-  if(st==3&&!mons.some(m=>m[1]==4))extra+=`, ${hp+30} no LVL 50`;
+  let extra=st<4?`, ${hp+10} no LVL ${[10,25,50][st-1]}`:'';
+  if(st==3&&!mons.some(m=>m[1]==4))extra=`, ${hp+30} no LVL 50`;
   if(nome==='Vagem'){hp=1;extra=''}
   const i=mons.findIndex(m=>m[0]===nome),nx=mons[i+1];
-  let evo=nx?`Evolui para ${nx[0]} no LVL ${[0,21,31,51][nx[1]-1]}`:'Forma final';
-  if(nome==='Bob the fish')evo='Evolui para Mega Bob no LVL 31';
+  let evo=nx?`Evolui para ${nx[0]} no LVL ${[0,20,40,60][nx[1]-1]}`:'Forma final';
+  if(nome==='Bob the fish')evo='Evolui para Mega Bob no LVL 40';
   const el=document.createElement('article');el.dataset.n=nome.toLowerCase();el.dataset.t=a+'|'+b;
   el.innerHTML=`<div class="pic"><img src="img/${slug}.png" alt="${nome}" loading="lazy" onerror="this.parentNode.innerHTML='?<small style=font-size:.8rem>img/${slug}.png</small>'"></div>
   <h3>#${id} ${nome}</h3><b>${a}${b?' / '+b:''}</b><br><small>Vida ${hp}${extra}<br>${evo}</small>
