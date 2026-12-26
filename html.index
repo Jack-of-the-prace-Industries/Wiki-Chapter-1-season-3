@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wiki NergiMons: Season 3, Chapter 1</title>
+<link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600&family=Alegreya+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#07090a;--card:#12171a;--tx:#e8e4da;--mut:#9aa39c;--red:#b3121b;--green:#7fe6a8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 'Alegreya Sans',sans-serif}
+header,main,nav{max-width:1100px;margin:auto;padding:16px}h1,h2,h3{font-family:'Grenze Gotisch',serif;margin:.4em 0}
+h1{font-size:clamp(2.4rem,8vw,4.6rem);border-bottom:4px solid var(--red)}h2{font-size:2rem;border-left:4px solid var(--red);padding-left:12px;margin-top:40px}
+nav{position:sticky;top:0;background:var(--bg);display:flex;gap:16px;flex-wrap:wrap;z-index:2}a{color:var(--green)}
+input,select{font:inherit;background:var(--card);color:var(--tx);border:1px solid #39434a;padding:8px;margin:0 8px 8px 0}
+.line{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:10px;margin-bottom:22px}
+article{background:var(--card);padding:12px;border-top:3px solid var(--red)}
+.pic{aspect-ratio:4/3;background:#000;display:grid;place-items:center;font:3rem 'Grenze Gotisch';color:#444}.pic img{width:100%;height:100%;object-fit:contain}
+small{color:var(--mut)}ul{padding-left:18px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #2a3238;padding:6px;text-align:left;vertical-align:top}
+</style></head><body>
+<header><h1>Wiki NergiMons</h1><p>O Jack da Praça, Season 3: The Nergi Path, Chapter 1.</p></header>
+<nav><a href="#guia">Como jogar</a><a href="#tipos">Tipos</a><a href="#dex">NergiDex</a><a href="#itens">Itens</a><a href="#rotas">Rotas</a><a href="#historia">História</a></nav>
+<main>
+<h2 id="guia">Como jogar</h2>
+<p>Escolha um inicial (Napo, J.J ou Borrach), capture NergiMons na grama, vença os treinadores e evolua sua equipe. Você começa com 3 NergiBox.</p>
+<ul>
+<li><b>Turnos:</b> na batalha dá para atacar, usar item, trocar de NergiMon ou dar RageQuit (só contra selvagens).</li>
+<li><b>Recarga:</b> o mesmo ataque não pode ser usado em dois rounds seguidos.</li>
+<li><b>Golpes:</b> há ataques corpo a corpo e elementais. Só os elementais causam dano extra por fraqueza.</li>
+<li><b>Crítico:</b> 8% de chance, com 1,5x de dano.</li>
+<li><b>Captura:</b> só em selvagens, com qualquer vida. Quanto menos vida, maior a chance. Numa NergiBox comum: 15% + até 65% conforme o dano (máximo 95%).</li>
+<li><b>Evolução:</b> aperte “Evoluir!” durante a batalha. 2º estágio no LVL 21, 3º no LVL 31, Ultra no LVL 51. O LVL máximo é 100.</li>
+<li><b>Experiência:</b> a cada inimigo derrotado, quem causou mais dano (e está vivo) ganha 5, 3 ou 1 LVL (1º, 2º, 3º estágio ou Ultra). Os outros que acertaram ganham 1.</li>
+<li><b>Cura:</b> Jason (na casa dele), Posto Nergi (Rota 2) e Santuário Nergi (Rota 3).</li>
+<li><b>Menu:</b> tecla M, com Mapa, Inventário, NergiMons e Enciclopédia.</li>
+</ul>
+<h2 id="tipos">Tipos e fraquezas</h2>
+<p>Fraqueza de tipo primário: +20 de dano. De tipo secundário: +10. No primário vale o tipo do atacante; no secundário, o elemento do golpe.</p>
+<div class="scroll"><table id="tt"><tr><th>Tipo<th>Classe<th>Toma mais dano de</table></div>
+<h2 id="dex">NergiDex</h2>
+<input id="q" placeholder="Buscar NergiMon" aria-label="Buscar NergiMon"><select id="f" aria-label="Filtrar por tipo"><option value="">Todos os tipos</option></select>
+<div id="list"></div>
+<h2 id="itens">Itens</h2>
+<p>Aparecem no chão e como prêmio de treinadores. A chance abaixo é a de cada item sorteado ser aquele.</p>
+<div class="scroll"><table id="it"><tr><th>Item<th>Efeito<th>Chance</table></div>
+<p><small>Nas boxes raras, a chance contra Anti-matéria e Lendários vai de 25% do valor (vida cheia) até quase 100% dele (quase sem vida). Uma box marcada com 100% nunca falha.</small></p>
+<h2 id="rotas">Rotas</h2>
+<h3>Rota 1: Jack’s City (de dia)</h3>
+<p>Selvagens após 5 a 10 segundos andando na grama. Objetivos para abrir a estrada: ter 2 NergiMons, ter um evoluído (LVL 20 ou mais) e vencer os 4 treinadores. Cada vitória dá 1 NergiBox e um item.</p>
+<div class="scroll"><table><tr><th>Treinador<th>Equipe (LVL)
+<tr><td>Pedro_br4000<td>Verity 5, Napo 5, Rayo 6
+<tr><td>Dxjsjr<td>Bob the fish 5, Et 5, C7 6
+<tr><td>Pedro_doce5<td>Verity 6, Taco 6, Napo 7
+<tr><td>Niko_piadocas<td>Gordoty 6, Napo 6, Maú 7</table></div>
+<h3>Rota 2: O Lobby (pôr do sol)</h3><p>Selvagens após 3 a 10 segundos. Cura no Posto Nergi. Treinadores ainda em construção.</p>
+<h3>Rota 3: A Floresta (noite)</h3><p>Selvagens após 3 a 5 segundos. Cura no Santuário Nergi. Treinadores ainda em construção.</p>
+<p><b>Selvagens:</b> aparecem no 1º estágio, do LVL 3 ao 8. Et e Lesbian Dog são os raros (6% dos encontros).</p>
+<h2 id="historia">História</h2>
+<p>Depois de fugir do Locusto, você descansa em casa. Lá fora, Hannah avisa que Jason quer conversar. O ritual do Jack da Praça deu errado e a cidade se encheu de NergiMons. Jason replicou a caixa de Nigerer em tamanho pequeno e pede que você escolha um inicial. O objetivo final é derrotar Lesbian Mother na floresta.</p>
+<details><summary>Planejado, ainda não está no jogo (contém spoilers)</summary>
+<p>Rota 2: Takakio100, dell_007, Adri_XTREM e Matheus. Rota 3: SAPOPEMBA777, ryan2228_38 e mario_132365 (com a Vagem). Final: batalha contra Lesbian Mother (LB Dogs, Ultra-Lord Verity e Mega Bob) e a aparição da Purple Girl.</p></details>
+</main>
+<script>
+// FOTOS: coloque em img/ um PNG com o nome mostrado em cada quadro (ex.: img/napo.png)
+// Golpe = nome:dano:elemento:efeito. Elemento "-" = corpo a corpo; "?" = elemental sem elemento.
+const L=[
+['Brainrot','Fogo',[['Napo',1,'Bola de fogo:20:Fogo;Mordida:10:-'],['Nápoles',2,'Lança-chamas:20:Fogo;Garrada:15:-;Recuper:0:Fogo:cura 20'],['Napolini',3,'Lança-chamas:40:Fogo;Garrada:35:-;Víbora:0:?:10 por 3 rounds;Recuper:0:Fogo:cura 30'],['Ultra Napolini',4,'Lança-chamas:80:Fogo;Garrada:75:-;Víbora:0:?:20 por round até o fim;Recuper:0:Fogo:cura 100%, 1 vez']]],
+['Aníbal','Vento',[['J.J',1,'Teia:10:Vento:prende 1 round;Mordida:10:-'],['Jefinho',2,'Teia:20:Vento:prende 2 rounds;Mordida:20:-:+10 por 1 round;Venem:0:?:10 por 3 rounds'],['Jeff, a aranha',3,'Teia:30:Vento:prende 2 rounds;Mordida:20:-:+20 por 1 round;Venem:0:?:20 por 3 rounds;Pulo:20:-'],['Ultra-Jeff, a aranha',4,'Teia:40:Vento:prende 3 rounds;Mordida:30:-:+30 por 1 round;Venem:0:?:10 por round até o fim;Pulo:50:-:1 vez']]],
+['Niche','Terra',[['Borrach',1,'Ataque:10:-;Apaga:10:-'],['Mr.Man',2,'Ataque:20:-;Apaga:20:-;Tatu:30:Terra'],['Mr.Aura',3,'Ataque:20:-;Apaga:20:-;Tatu:30:Terra;Desafio:0:-:sorte, 20% = 50 de dano, 50% = 30, 30% = perde 20 de vida'],['Ultra-Mr.Aura',4,'Ataque:40:-;Apaga:20:-:bloqueia corpo a corpo;Tatu:50:Terra:1 vez;Desafio:0:-:sorte, 30% = 100 de dano, 40% = 50, 30% = perde 40 de vida']]],
+['Brainrot','Vento',[['Verity',1,'Rolagem:10:-;Hey, its me!:15:Vento'],['Master Verity',2,'Soco:20:-;Hey, its me!:15:Vento;Master of Humanity:20:-'],['Lord Verity',3,'Soco:30:-;Hey, its me!:25:Vento;Master of Humanity:20:-;Lord Verity:40:-'],['Ultra-Lord Verity',4,'Soco:40:-;Hey, its me!:30:Vento:atordoa 1 round;Master of Humanity:40:-;Lord Verity:40:-']]],
+['Aníbal','Voador',[['Bob the fish',1,'Ondas:30:Água;Voar:20:-:desvia;Aurelea:30:-:volta com 0 (50%), 10 (30%) ou 30 (20%)']]],
+['Aníbal','Lendário',[['Mega Bob',3,'Ondas:50:Água;Vento Áureo:30:Vento;Fogo Fantasmagórico:30:Fogo;Tremor:30:Terra']],1],
+['Niche','Anti-Materia',[['Et',1,'Soco:20:-;Cut:20:-'],['Alien',2,'Soco:20:-;Cut:20:-:sangra 5 por round;Pistola a laser:0:Anti-Materia:cura 20'],['Dont Forget',3,'Soco:30:-;Cut:20:-:sangra 10 por round;Pistola a laser:0:Anti-Materia:cura 20;Pistola anti-matéria:10:Anti-Materia:+10 a cada uso'],['Ultra Dont Forget',4,'Soco:50:-;Cut:30:-:sangra 20 por round;Pistola a laser:0:Anti-Materia:cura 100;Pistola anti-matéria:30:Anti-Materia:+10 a cada uso']]],
+["Jack's",'Lendário',[['Lesbian Dog',1,'Investida:10:-;Mordida:10:-'],['TwoDogs',2,'Investida:20:-;Mordida:10:-:sangra 10 por round;Grito:20:Vento'],['LB Dogs',3,'Investida:30:-;Mordida:20:-:sangra 10 por round;Grito:30:Vento;Terremoto:40:Terra:recarga de 3']]],
+["Locust's",'Voador',[['Maú',1,'Grito:10:Vento;Voar:0:-:desvia'],['Maldoso',2,'Grito:20:Vento;Voar:0:-:desvia;Bicada:10:-:+10 crescente'],['Malefico',3,'Grito:30:Vento;Voar:0:-:desvia;Bicada:20:-:+10 crescente;VooRazante:50:-:1 vez']]],
+["Locust's",'Voador',[['Urutau',1,'Alho Poro:20:-;Voar:0:-:desvia'],['Urutau-pequeno',2,'Grito:30:Vento;Voar:0:-:desvia;Bicada:30:-:+10 crescente'],['Urutau-grande',3,'Grito:40:Vento;Voar:0:-:desvia;Bicada:30:-:+15 crescente;VooRazante:50:-:1 vez']]],
+['Horror','Lendário',[['Vagem',3,'Toque da vagem:300:-;Sementes de vagem:0:?:100 por round;Sopa de vagem:1000:-;Vagem Frita:0:-:+100 em todos os golpes']]],
+['Brainrot','',[['Gordoty',1,'Rolagem:30:-;Flatulência:0:?:10 por round'],['Obesity',3,'Rolagem:40:-;Flatulência:0:?:20 por round;Preguiça:0:-:deita e não toma dano;Its me, obesity:50:-']]],
+['Brainrot','',[['Taco',1,'Alto usagem:20:-;Giro tático:20:-'],['Tronco',2,'Alto usagem:30:-;Giro tático:30:-;Terra:0:Terra:cega 1 round'],['Tung Tung',3,'Alto usagem:40:-;Giro tático:40:-;Terra:0:Terra:cega 1 round;Tacada:30:-:sangra 10 por 3 rounds']]],
+['Brainrot','Água',[['Traca',1,'Ondas:10:Água;Voar:20:-'],['Tramon',2,'Ondas:30:Água;Voar:20:-:desvia;Girei:30:-:atordoa 1 round'],['Tralala',3,'Ondas:40:Água;Voar:30:-:desvia;Girei:40:-:atordoa 1 round;Aguoso:0:Água:inimigo erra 50%']]],
+['Niche','Fogo',[['Rayo',1,'Acceleracers:0:-:cega, 30% de erro;HotWheels:20:Fogo'],['McQueen',2,'Herbie:0:-:cega, 30% de erro;DMC-12:30:Fogo:+10 por 2 rounds;KaChow!:0:-:10 por 3 rounds'],['Marquinhos',3,'General-lee:0:-:cega, 50% de erro;Rápido e furioso:40:Fogo:+10 por 2 rounds;KaChow!:0:-:20 por 2 rounds;Ecto-1:50:Fogo'],['Ultra Marquinhos',4,'Ataque do Dragão Giratório:50:-;Relâmpago Dragão Bola de Fogo de Canhão:100:Fogo;Toon Cars:30:-:+5 por round, 30% de erro;O rei:50:Fogo']]],
+['Niche','Fogo',[['C7',1,'Boludo:20:Fogo;Laser Eyes:10:Fogo'],['Pessi',2,'Boludo:30:Fogo;Laser Eyes:20:Fogo;Galvano:0:-:desvia'],['DaVilla',3,'Boludo:40:Fogo;Laser Eyes:30:Fogo;Galvano:0:-:desvia;Futebol Proibido:40:-']]],
+['Niche','',[['Basket',1,'Bola:10:-;Drible:0:-:desvia'],['Libron',2,'Bola:20:-;Drible:0:-:desvia;Que passe:0:-:devolve o dano do round'],['Miguer',3,'Bola:30:-;Drible:0:-:desvia;Que passe:0:-:devolve o dano +5;De três:0:-:30 (50%), 40 (30%) ou 50 (20%)'],['Ultra Miguer',4,'Bola:40:-;Drible:10:-:desvia;Que passe:0:-:devolve o dano +20;De três:50:Vento']]]
+];
+const W={Brainrot:'Niche','Aníbal':'Brainrot',Niche:'Aníbal',"Jack's":'Horror',"Locust's":"Jack's",Horror:"Locust's",Fogo:'Água','Água':'Vento',Terra:'Fogo',Vento:'Terra',Voador:'Vento, Água','Anti-Materia':'Fogo, Terra','Lendário':'nenhum'};
+const $=s=>document.querySelector(s);
+Object.entries(W).forEach(([t,w],i)=>{$('#tt').insertRow().innerHTML=`<td>${t}<td>${i<6?'Primário':'Secundário'}<td>${w}`;$('#f').add(new Option(t))});
+let n=0;
+for(const [a,b,mons,noUltra] of L){
+ const g=document.createElement('div');g.className='line';
+ for(const [nome,st,atks] of mons){
+  const id=String(++n).padStart(3,'0'),slug=nome.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-');
+  let hp=[50,100,150,250][st-1];if(b==='Lendário'||b==='Anti-Materia')hp+=st==2?20:st>2?30:0;
+  let extra=st<4?`, ${hp+10} no LVL ${[10,25,40][st-1]}`:'';
+  if(st==3&&!mons.some(m=>m[1]==4))extra+=`, ${hp+30} no LVL 50`;
+  if(nome==='Vagem'){hp=1;extra=''}
+  const i=mons.findIndex(m=>m[0]===nome),nx=mons[i+1];
+  let evo=nx?`Evolui para ${nx[0]} no LVL ${[0,21,31,51][nx[1]-1]}`:'Forma final';
+  if(nome==='Bob the fish')evo='Evolui para Mega Bob no LVL 31';
+  const el=document.createElement('article');el.dataset.n=nome.toLowerCase();el.dataset.t=a+'|'+b;
+  el.innerHTML=`<div class="pic"><img src="img/${slug}.png" alt="${nome}" loading="lazy" onerror="this.parentNode.innerHTML='?<small style=font-size:.8rem>img/${slug}.png</small>'"></div>
+  <h3>#${id} ${nome}</h3><b>${a}${b?' / '+b:''}</b><br><small>Vida ${hp}${extra}<br>${evo}</small>
+  <ul>${atks.split(';').map(s=>{const [an,d,e,x]=s.split(':');return `<li><b>${an}</b> ${+d?d+' de dano':''} <small>${e==='-'?'corpo a corpo':e==='?'?'elemental':'elemental, '+e}${x?'. '+x:''}</small></li>`}).join('')}</ul>
+  ${nome==='Vagem'?'<small>Passiva: quem atacar leva 100 de dano. Não aparece na grama nesta versão.</small>':''}`;
+  g.append(el)
+ }
+ $('#list').append(g)
+}
+const filtrar=()=>{const q=$('#q').value.toLowerCase(),t=$('#f').value;document.querySelectorAll('.line').forEach(g=>{let v=0;for(const c of g.children){const ok=c.dataset.n.includes(q)&&(!t||c.dataset.t.split('|').includes(t));c.hidden=!ok;v+=ok}g.hidden=!v})};
+$('#q').oninput=$('#f').onchange=filtrar;
+const I=[['Poção de vida','Cura 20',30],['Poção de vida Plus','Cura 30',14],['Poção Plus Ultra','Cura 50',5],['Poção Plus Ultra Mega','Cura toda a vida',2],['NergiBox','Captura comuns; não pega Anti-matéria nem Lendário',30],['Nergi Ultra Box','Comum +20 pontos; Anti 30%, Lendário 20%',12],['Nergi Mega Box','Comum +35 pontos; Anti 40%, Lendário 30%',5],['Box de Anti-matéria','Comum 100%; Anti 50%, Lendário 40%',2],['Box Lendária','100% em comum, Anti e Lendário',1],['Box Ultra Lacrada Lendária','100% em tudo; a única que pega a Vagem',.1],['Borrifador da força','Próximo ataque +10',25],['Borrifador da ultra força','Próximo ataque +20',12],['Borrifador da mega força','Próximo ataque +30',5],['Kunai','+5 de dano, não gasta turno (1 por round)',10],['Kunai afiada','+15 de dano, não gasta turno (1 por round)',4]];
+const tot=I.reduce((s,i)=>s+i[2],0);I.forEach(([a,b,w])=>$('#it').insertRow().innerHTML=`<td>${a}<td>${b}<td>${(w/tot*100).toFixed(1).replace('.',',')}%`);
+</script></body></html>
